@@ -1,0 +1,33 @@
+{
+  "name": "json-layer-why",
+  "version": "0.1.0",
+  "description": "Find which ordered JSON configuration layer supplies a key without printing its value",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  },
+  "bin": {
+    "json-layer-why": "src/cli.cjs"
+  },
+  "files": [
+    "src/cli.cjs",
+    "SECURITY.md",
+    "CHANGELOG.md",
+    "src/core.cjs"
+  ],
+  "scripts": {
+    "test": "node tests/cli.test.cjs"
+  },
+  "funding": {
+    "type": "individual",
+    "url": "https://buymeacoffee.com/eztoolgo"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/deepstriker88/json-layer-why.git"
+  },
+  "bugs": {
+    "url": "https://github.com/deepstriker88/json-layer-why/issues"
+  },
+  "homepage": "https://github.com/deepstriker88/json-layer-why#readme"
+}
